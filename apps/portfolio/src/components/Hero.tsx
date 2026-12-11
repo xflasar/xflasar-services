@@ -29,7 +29,7 @@ export function Hero() {
           setGhActivity(json.data)
         }
       })
-      .catch(() => {})
+      .catch(() => { })
   }, [])
 
   const handleScroll = (id: string) => (e: React.MouseEvent) => {
@@ -149,82 +149,84 @@ export function Hero() {
               <span className="text-[10px] text-[#b59cfc]">↗</span>
             </a>
 
-            <div
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#181b28]/40 border border-white/5 text-xs text-[#949ba4]/50 cursor-not-allowed select-none"
-              title="Coming Soon"
+            <a
+              href="https://aki.xflasar.com"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#181b28] hover:bg-[#202538] border border-white/10 hover:border-[#b59cfc]/60 text-xs font-semibold text-[#f2f3f5] hover:text-[#b59cfc] transition-all shadow-sm"
             >
               <span>🐾 Aki</span>
-              <span className="text-[9px] uppercase font-mono px-1 rounded bg-white/5 text-[#949ba4]/60">Soon</span>
-            </div>
+          <span className="text-[10px] text-[#b59cfc]">↗</span>
+        </a>
 
-            <a
-              href="https://github.com/xflasar"
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#181b28] hover:bg-[#202538] border border-white/10 hover:border-white/20 text-xs font-medium text-[#b5bac1] hover:text-[#f2f3f5] transition-all group"
-            >
-              <Github className="w-3.5 h-3.5 text-[#949ba4] group-hover:text-white transition-colors shrink-0" />
-              <span>GitHub</span>
-              {ghActivity && ghActivity.publicRepos > 0 && (
-                <span className="text-[10px] px-1.5 py-0.2 rounded-full bg-white/10 font-mono text-[#b5bac1]">
-                  {ghActivity.publicRepos}
-                </span>
-              )}
-              <span className="text-[10px] text-[#949ba4]">↗</span>
-            </a>
-
-            <a
-              href="https://instagram.com/xsupefly"
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#181b28] hover:bg-[#202538] border border-white/10 hover:border-[#b59cfc]/60 text-xs font-medium text-[#b5bac1] hover:text-[#f2f3f5] transition-all group"
-            >
-              <Instagram className="w-3.5 h-3.5 text-[#b59cfc] group-hover:text-white transition-colors shrink-0" />
-              <span>Instagram</span>
-              <span className="text-[10px] text-[#949ba4] group-hover:text-[#b59cfc] transition-colors">↗</span>
-            </a>
-          </div>
-
-          {/* Live GitHub Commit Badge */}
-          {ghActivity?.latestCommit && (
-            <div className="pt-2 animate-fadeIn">
-              <a
-                href={ghActivity.latestCommit.repoUrl}
-                target="_blank"
-                rel="noreferrer"
-                title={`Pushed to ${ghActivity.latestCommit.repo}: "${ghActivity.latestCommit.message}"`}
-                className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0e1019]/80 border border-white/10 hover:border-[#3ba55d]/50 text-xs font-mono text-[#949ba4] hover:text-[#f2f3f5] transition-all shadow-sm max-w-md truncate"
-              >
-                <span className="w-1.5 h-1.5 rounded-full bg-[#3ba55d] animate-pulse shrink-0" />
-                <span className="text-[#3ba55d] font-semibold shrink-0">GitHub</span>
-                <span className="text-[#b59cfc] font-medium shrink-0">{ghActivity.latestCommit.repo}</span>
-                <span className="text-white/20 shrink-0">•</span>
-                <span className="text-[#dbdee1] truncate max-w-[160px] sm:max-w-[220px]">
-                  {ghActivity.latestCommit.message}
-                </span>
-                <span className="text-[#949ba4] text-[10px] shrink-0 font-sans ml-0.5">
-                  ({ghActivity.latestCommit.timeAgo})
-                </span>
-              </a>
-            </div>
+        <a
+          href="https://github.com/xflasar"
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#181b28] hover:bg-[#202538] border border-white/10 hover:border-white/20 text-xs font-medium text-[#b5bac1] hover:text-[#f2f3f5] transition-all group"
+        >
+          <Github className="w-3.5 h-3.5 text-[#949ba4] group-hover:text-white transition-colors shrink-0" />
+          <span>GitHub</span>
+          {ghActivity && ghActivity.publicRepos > 0 && (
+            <span className="text-[10px] px-1.5 py-0.2 rounded-full bg-white/10 font-mono text-[#b5bac1]">
+              {ghActivity.publicRepos}
+            </span>
           )}
-        </div>
+          <span className="text-[10px] text-[#949ba4]">↗</span>
+        </a>
+
+        <a
+          href="https://instagram.com/xsupefly"
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#181b28] hover:bg-[#202538] border border-white/10 hover:border-[#b59cfc]/60 text-xs font-medium text-[#b5bac1] hover:text-[#f2f3f5] transition-all group"
+        >
+          <Instagram className="w-3.5 h-3.5 text-[#b59cfc] group-hover:text-white transition-colors shrink-0" />
+          <span>Instagram</span>
+          <span className="text-[10px] text-[#949ba4] group-hover:text-[#b59cfc] transition-colors">↗</span>
+        </a>
       </div>
 
-      {/* Downward Scroll Indicator */}
-      <a
-        href="#projects"
-        onClick={handleScroll('projects')}
-        aria-label="Scroll to projects"
-        className="group flex flex-col items-center gap-1.5 text-xs text-[#949ba4] hover:text-[#f2f3f5] transition-colors cursor-pointer"
-      >
+      {/* Live GitHub Commit Badge */}
+      {ghActivity?.latestCommit && (
+        <div className="pt-2 animate-fadeIn">
+          <a
+            href={ghActivity.latestCommit.repoUrl}
+            target="_blank"
+            rel="noreferrer"
+            title={`Pushed to ${ghActivity.latestCommit.repo}: "${ghActivity.latestCommit.message}"`}
+            className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0e1019]/80 border border-white/10 hover:border-[#3ba55d]/50 text-xs font-mono text-[#949ba4] hover:text-[#f2f3f5] transition-all shadow-sm max-w-md truncate"
+          >
+            <span className="w-1.5 h-1.5 rounded-full bg-[#3ba55d] animate-pulse shrink-0" />
+            <span className="text-[#3ba55d] font-semibold shrink-0">GitHub</span>
+            <span className="text-[#b59cfc] font-medium shrink-0">{ghActivity.latestCommit.repo}</span>
+            <span className="text-white/20 shrink-0">•</span>
+            <span className="text-[#dbdee1] truncate max-w-[160px] sm:max-w-[220px]">
+              {ghActivity.latestCommit.message}
+            </span>
+            <span className="text-[#949ba4] text-[10px] shrink-0 font-sans ml-0.5">
+              ({ghActivity.latestCommit.timeAgo})
+            </span>
+          </a>
+        </div>
+      )}
+    </div>
+      </div >
+
+    {/* Downward Scroll Indicator */ }
+    < a
+  href = "#projects"
+  onClick = { handleScroll('projects') }
+  aria - label="Scroll to projects"
+  className = "group flex flex-col items-center gap-1.5 text-xs text-[#949ba4] hover:text-[#f2f3f5] transition-colors cursor-pointer"
+    >
         <span className="text-[11px] tracking-wider uppercase opacity-75 group-hover:opacity-100">
           {dict.hero.scrollDown}
         </span>
         <div className="p-1 rounded-full bg-[#181b28] border border-white/10 group-hover:border-[#7053e3]/50 group-hover:bg-[#232738] transition-all animate-bounce">
           <ChevronDown className="w-4 h-4 text-[#b59cfc]" />
         </div>
-      </a>
-    </section>
+      </a >
+    </section >
   )
 }

@@ -164,145 +164,148 @@ export function AboutAndContact() {
                                         <p className="text-[11px] text-[#949ba4] mt-1 font-medium leading-snug line-clamp-2">{dict.about.subdomains.blogDesc}</p>
                                     </div>
 
-                                    <div
-                                        title="Coming Soon"
-                                        className="flex flex-col justify-between p-2.5 rounded bg-[#06070c] border border-white/5 opacity-70 cursor-not-allowed shadow-sm select-none"
+                                    <a
+                                        href="https://aki.xflasar.com"
+                                        target="_blank"
+                                        rel="noreferrer"
+                                        title={dict.about.subdomains.akiDesc}
+                                        className="group flex flex-col justify-between p-2.5 rounded bg-[#06070c] border border-white/10 hover:border-[#b59cfc]/60 hover:bg-[#181b28] transition-all shadow-sm"
                                     >
                                         <div className="flex items-center justify-between">
-                                            <span className="text-xs sm:text-sm font-bold text-[#b5bac1]">🐾 Aki</span>
-                                            <span className="text-[10px] uppercase font-mono px-1.5 py-0.2 rounded bg-white/10 text-[#b5bac1] font-semibold">Soon</span>
+                                            <span className="text-xs sm:text-sm font-bold text-[#f2f3f5] group-hover:text-[#b59cfc] transition-colors">🐾 Aki</span>
+                                            <span className="text-[10px] text-[#b59cfc] font-mono">↗</span>
                                         </div>
                                         <p className="text-[11px] text-[#949ba4] mt-1 font-medium leading-snug line-clamp-2">{dict.about.subdomains.akiDesc}</p>
-                                    </div>
+                            </a>
 
-                                    <a
-                                        href="https://gaming.xflasar.com"
-                                        target="_blank"
-                                        rel="noreferrer"
-                                        title={dict.about.subdomains.gamingDesc}
-                                        className="group flex flex-col justify-between p-2.5 rounded bg-[#06070c] border border-white/10 hover:border-[#b59cfc]/60 hover:bg-[#181b28] transition-all shadow-sm"
-                                    >
-                                        <div className="flex items-center justify-between">
-                                            <span className="text-xs sm:text-sm font-bold text-[#f2f3f5] group-hover:text-[#b59cfc] transition-colors">🎮 Gaming</span>
-                                            <ExternalLink className="w-3.5 h-3.5 text-[#b5bac1] group-hover:text-[#b59cfc] transition-colors shrink-0" />
-                                        </div>
-                                        <p className="text-[11px] text-[#b5bac1] mt-1 font-medium leading-snug line-clamp-2">{dict.about.subdomains.gamingDesc}</p>
-                                    </a>
-
-                                    <a
-                                        href="https://anime.xflasar.com"
-                                        target="_blank"
-                                        rel="noreferrer"
-                                        title={dict.about.subdomains.animeDesc}
-                                        className="group flex flex-col justify-between p-2.5 rounded bg-[#06070c] border border-white/10 hover:border-[#b59cfc]/60 hover:bg-[#181b28] transition-all shadow-sm"
-                                    >
-                                        <div className="flex items-center justify-between">
-                                            <span className="text-xs sm:text-sm font-bold text-[#f2f3f5] group-hover:text-[#b59cfc] transition-colors">⛩️ Anime / Manga</span>
-                                            <ExternalLink className="w-3.5 h-3.5 text-[#b5bac1] group-hover:text-[#b59cfc] transition-colors shrink-0" />
-                                        </div>
-                                        <p className="text-[11px] text-[#b5bac1] mt-1 font-medium leading-snug line-clamp-2">{dict.about.subdomains.animeDesc}</p>
-                                    </a>
+                            <a
+                                href="https://gaming.xflasar.com"
+                                target="_blank"
+                                rel="noreferrer"
+                                title={dict.about.subdomains.gamingDesc}
+                                className="group flex flex-col justify-between p-2.5 rounded bg-[#06070c] border border-white/10 hover:border-[#b59cfc]/60 hover:bg-[#181b28] transition-all shadow-sm"
+                            >
+                                <div className="flex items-center justify-between">
+                                    <span className="text-xs sm:text-sm font-bold text-[#f2f3f5] group-hover:text-[#b59cfc] transition-colors">🎮 Gaming</span>
+                                    <ExternalLink className="w-3.5 h-3.5 text-[#b5bac1] group-hover:text-[#b59cfc] transition-colors shrink-0" />
                                 </div>
-                            </div>
+                                <p className="text-[11px] text-[#b5bac1] mt-1 font-medium leading-snug line-clamp-2">{dict.about.subdomains.gamingDesc}</p>
+                            </a>
 
-                            {/* Contact */}
-                            <div className="bg-[#0e1019] rounded-lg border border-white/10 p-3 sm:p-4 space-y-2.5 hover:border-[#7053e3]/40 transition-colors">
-                                <div className="space-y-0.5">
-                                    <div className="flex items-center gap-1.5 text-[#3ba55d] text-[10px] font-mono font-semibold uppercase tracking-wider">
-                                        <span className="w-1.5 h-1.5 rounded-full bg-[#3ba55d] animate-pulse" />
-                                        <span>{dict.about.openInquiries}</span>
-                                    </div>
-                                    <h4 className="text-sm font-bold text-[#f2f3f5]">{dict.about.connectTitle}</h4>
+                            <a
+                                href="https://anime.xflasar.com"
+                                target="_blank"
+                                rel="noreferrer"
+                                title={dict.about.subdomains.animeDesc}
+                                className="group flex flex-col justify-between p-2.5 rounded bg-[#06070c] border border-white/10 hover:border-[#b59cfc]/60 hover:bg-[#181b28] transition-all shadow-sm"
+                            >
+                                <div className="flex items-center justify-between">
+                                    <span className="text-xs sm:text-sm font-bold text-[#f2f3f5] group-hover:text-[#b59cfc] transition-colors">⛩️ Anime / Manga</span>
+                                    <ExternalLink className="w-3.5 h-3.5 text-[#b5bac1] group-hover:text-[#b59cfc] transition-colors shrink-0" />
                                 </div>
-
-                                {/* Email copy */}
-                                <div className="flex flex-col gap-1 pt-1 border-t border-white/5">
-                                    <div className="flex items-center justify-between text-[11px] text-[#949ba4]">
-                                        <span>{dict.about.emailLabel}</span>
-                                        <button
-                                            onClick={handleCopyEmail}
-                                            title="Click to copy email"
-                                            className="group flex items-center gap-1 font-mono text-[11px] text-[#f2f3f5] hover:text-[#b59cfc] transition-colors focus:outline-none"
-                                        >
-                                            <span className="font-semibold">xflasar@gmail.com</span>
-                                            {copied ? (
-                                                <Check className="w-3 h-3 text-[#3ba55d]" />
-                                            ) : (
-                                                <Copy className="w-3 h-3 text-[#949ba4] group-hover:text-[#b59cfc] transition-colors opacity-70 group-hover:opacity-100" />
-                                            )}
-                                            {copied && <span className="text-[10px] text-[#3ba55d] font-sans font-semibold">Zkopírováno!</span>}
-                                        </button>
-                                    </div>
-                                    <div className="flex items-center justify-between text-[11px] text-[#949ba4]">
-                                        <span>{dict.about.locationLabel}</span>
-                                        <span className="text-[#f2f3f5] font-medium text-[11px]">{dict.about.locationValue}</span>
-                                    </div>
-                                </div>
-
-                                {/* Links & CV */}
-                                <div className="space-y-1.5 pt-0.5">
-                                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5">
-                                        <a
-                                            href="mailto:xflasar@gmail.com"
-                                            className="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-md bg-[#5865F2] hover:bg-[#4752c4] text-white text-[11px] font-semibold transition-all shadow-sm"
-                                        >
-                                            <Mail className="w-3 h-3 shrink-0" />
-                                            <span>Email</span>
-                                        </a>
-
-                                        <a
-                                            href="https://github.com/xflasar"
-                                            target="_blank"
-                                            rel="noreferrer"
-                                            className="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-md bg-[#181b28] hover:bg-[#232738] text-[#f2f3f5] border border-white/10 text-[11px] font-semibold transition-all"
-                                        >
-                                            <Github className="w-3 h-3 shrink-0" />
-                                            <span>GitHub</span>
-                                        </a>
-
-                                        <a
-                                            href="https://instagram.com/xsupefly"
-                                            target="_blank"
-                                            rel="noreferrer"
-                                            className="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-md bg-[#181b28] hover:bg-[#232738] text-[#f2f3f5] border border-white/10 hover:border-[#7053e3]/40 text-[11px] font-semibold transition-all group"
-                                        >
-                                            <Instagram className="w-3 h-3 shrink-0 text-[#b59cfc] group-hover:text-white transition-colors" />
-                                            <span>Instagram</span>
-                                        </a>
-                                    </div>
-
-                                    <button
-                                        type="button"
-                                        disabled
-                                        title={dict.about.cvPreparing || 'Připravuje se...'}
-                                        className="w-full inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-md bg-[#06070c] text-[#949ba4] border border-white/5 text-[11px] font-medium cursor-not-allowed opacity-75"
-                                    >
-                                        <FileDown className="w-3 h-3 text-[#b59cfc]/60" />
-                                        <span>{dict.about.downloadCv} (PDF)</span>
-                                        <span className="text-[10px] text-[#b59cfc] font-mono bg-[#181b28] px-1.5 py-0.5 rounded border border-white/5 ml-1">
-                                            {dict.about.cvPreparing}
-                                        </span>
-                                    </button>
-                                </div>
-                            </div>
-
+                                <p className="text-[11px] text-[#b5bac1] mt-1 font-medium leading-snug line-clamp-2">{dict.about.subdomains.animeDesc}</p>
+                            </a>
                         </div>
                     </div>
-                </div>
-            </div>
 
-            {/* Footer */}
-            <div className="absolute bottom-3 left-0 right-0 px-4 sm:px-8">
-                <div className="max-w-6xl mx-auto pt-2 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between text-[11px] text-[#949ba4] gap-1">
-                    <p>© {new Date().getFullYear()} xflasar.com • {dict.about.footer}</p>
-                    <div className="flex items-center gap-2">
-                        <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-[#181b28] border border-white/5 font-mono text-[10px] text-[#949ba4]">
-                            <span className="w-1.5 h-1.5 rounded-full bg-[#3ba55d] animate-pulse" />
-                            <span>Server • Docker</span>
-                        </span>
+                    {/* Contact */}
+                    <div className="bg-[#0e1019] rounded-lg border border-white/10 p-3 sm:p-4 space-y-2.5 hover:border-[#7053e3]/40 transition-colors">
+                        <div className="space-y-0.5">
+                            <div className="flex items-center gap-1.5 text-[#3ba55d] text-[10px] font-mono font-semibold uppercase tracking-wider">
+                                <span className="w-1.5 h-1.5 rounded-full bg-[#3ba55d] animate-pulse" />
+                                <span>{dict.about.openInquiries}</span>
+                            </div>
+                            <h4 className="text-sm font-bold text-[#f2f3f5]">{dict.about.connectTitle}</h4>
+                        </div>
+
+                        {/* Email copy */}
+                        <div className="flex flex-col gap-1 pt-1 border-t border-white/5">
+                            <div className="flex items-center justify-between text-[11px] text-[#949ba4]">
+                                <span>{dict.about.emailLabel}</span>
+                                <button
+                                    onClick={handleCopyEmail}
+                                    title="Click to copy email"
+                                    className="group flex items-center gap-1 font-mono text-[11px] text-[#f2f3f5] hover:text-[#b59cfc] transition-colors focus:outline-none"
+                                >
+                                    <span className="font-semibold">xflasar@gmail.com</span>
+                                    {copied ? (
+                                        <Check className="w-3 h-3 text-[#3ba55d]" />
+                                    ) : (
+                                        <Copy className="w-3 h-3 text-[#949ba4] group-hover:text-[#b59cfc] transition-colors opacity-70 group-hover:opacity-100" />
+                                    )}
+                                    {copied && <span className="text-[10px] text-[#3ba55d] font-sans font-semibold">Zkopírováno!</span>}
+                                </button>
+                            </div>
+                            <div className="flex items-center justify-between text-[11px] text-[#949ba4]">
+                                <span>{dict.about.locationLabel}</span>
+                                <span className="text-[#f2f3f5] font-medium text-[11px]">{dict.about.locationValue}</span>
+                            </div>
+                        </div>
+
+                        {/* Links & CV */}
+                        <div className="space-y-1.5 pt-0.5">
+                            <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5">
+                                <a
+                                    href="mailto:xflasar@gmail.com"
+                                    className="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-md bg-[#5865F2] hover:bg-[#4752c4] text-white text-[11px] font-semibold transition-all shadow-sm"
+                                >
+                                    <Mail className="w-3 h-3 shrink-0" />
+                                    <span>Email</span>
+                                </a>
+
+                                <a
+                                    href="https://github.com/xflasar"
+                                    target="_blank"
+                                    rel="noreferrer"
+                                    className="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-md bg-[#181b28] hover:bg-[#232738] text-[#f2f3f5] border border-white/10 text-[11px] font-semibold transition-all"
+                                >
+                                    <Github className="w-3 h-3 shrink-0" />
+                                    <span>GitHub</span>
+                                </a>
+
+                                <a
+                                    href="https://instagram.com/xsupefly"
+                                    target="_blank"
+                                    rel="noreferrer"
+                                    className="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-md bg-[#181b28] hover:bg-[#232738] text-[#f2f3f5] border border-white/10 hover:border-[#7053e3]/40 text-[11px] font-semibold transition-all group"
+                                >
+                                    <Instagram className="w-3 h-3 shrink-0 text-[#b59cfc] group-hover:text-white transition-colors" />
+                                    <span>Instagram</span>
+                                </a>
+                            </div>
+
+                            <button
+                                type="button"
+                                disabled
+                                title={dict.about.cvPreparing || 'Připravuje se...'}
+                                className="w-full inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-md bg-[#06070c] text-[#949ba4] border border-white/5 text-[11px] font-medium cursor-not-allowed opacity-75"
+                            >
+                                <FileDown className="w-3 h-3 text-[#b59cfc]/60" />
+                                <span>{dict.about.downloadCv} (PDF)</span>
+                                <span className="text-[10px] text-[#b59cfc] font-mono bg-[#181b28] px-1.5 py-0.5 rounded border border-white/5 ml-1">
+                                    {dict.about.cvPreparing}
+                                </span>
+                            </button>
+                        </div>
                     </div>
+
                 </div>
             </div>
+        </div>
+            </div >
+
+        {/* Footer */ }
+        < div className = "absolute bottom-3 left-0 right-0 px-4 sm:px-8" >
+            <div className="max-w-6xl mx-auto pt-2 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between text-[11px] text-[#949ba4] gap-1">
+                <p>© {new Date().getFullYear()} xflasar.com • {dict.about.footer}</p>
+                <div className="flex items-center gap-2">
+                    <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-[#181b28] border border-white/5 font-mono text-[10px] text-[#949ba4]">
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#3ba55d] animate-pulse" />
+                        <span>Server • Docker</span>
+                    </span>
+                </div>
+            </div>
+            </div >
         </SectionContainer >
     )
 }
