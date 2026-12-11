@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "backToPortfolio": "← Portfolio",
+    "status": "Zarezervována"
+  },
+  "hero": {
+    "badge": "🐾 REZERVACE POTVRZENA",
+    "title": "Aki",
+    "pickupLabel": "Odběr",
+    "pickupDates": "1. 1. 2027 – 3. 1. 2027",
+    "countdownTitle": "Odpočet do odběru",
+    "days": "Dní",
+    "hours": "Hodin",
+    "minutes": "Minut",
+    "seconds": "Sekund",
+    "arrived": "Aki už je doma! 🎉",
+    "breedLabel": "Plemeno",
+    "breedValue": "Australský ovčák (Aussie)",
+    "genderLabel": "Pohlaví",
+    "genderValue": "Fena",
+    "colorLabel": "Zbarvení",
+    "colorValue": "Black Tri-Color",
+    "ageLabel": "Věk",
+    "bornLabel": "Nar. 3. 11. 2026",
+    "weeks": "týdnů",
+    "daysOld": "dní",
+    "months": "měsíců"
+  },
+  "puppies": {
+    "title": "Maisi & Glejn",
+    "subtitle": "Jedna z nich bude Aki — chovatelka ještě vybírá, kterou si nechá.",
+    "maisi": "Maisi",
+    "glejn": "Glejn",
+    "placeholder": "Fotka ({file})"
+  },
+  "footer": {
+    "text": "aki.xflasar.com"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "backToPortfolio": "← Portfolio",
+    "status": "Reserved"
+  },
+  "hero": {
+    "badge": "🐾 RESERVATION CONFIRMED",
+    "title": "Aki",
+    "pickupLabel": "Pickup",
+    "pickupDates": "Jan 1 – Jan 3, 2027",
+    "countdownTitle": "Countdown to Pickup",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds",
+    "arrived": "Aki is home! 🎉",
+    "breedLabel": "Breed",
+    "breedValue": "Australian Shepherd (Aussie)",
+    "genderLabel": "Gender",
+    "genderValue": "Female",
+    "colorLabel": "Color",
+    "colorValue": "Black Tri-Color",
+    "ageLabel": "Age",
+    "bornLabel": "Born Nov 3, 2026",
+    "weeks": "weeks",
+    "daysOld": "days",
+    "months": "months"
+  },
+  "puppies": {
+    "title": "Maisi & Glejn",
+    "subtitle": "One of them will be Aki — breeder is still deciding which one to keep.",
+    "maisi": "Maisi",
+    "glejn": "Glejn",
+    "placeholder": "Photo ({file})"
+  },
+  "footer": {
+    "text": "aki.xflasar.com"
+  }
+}
